@@ -1,7 +1,0 @@
-Upload the initial version of the Batch Download & Rename Helper browser extension.
-
-Features included:
-- Automatically rename downloaded files using link text
-- Support for multiple file formats
-- Drag-select multiple links for batch download
-- Right-click menu for quick download
